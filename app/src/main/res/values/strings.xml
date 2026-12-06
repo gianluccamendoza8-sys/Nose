@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">Streak Alert</string>
+    <string name="permission_title">Permiso de Superposición</string>
+    <string name="permission_subtitle">Para mostrar el mensaje y las monedas fuera de la app sobre la pantalla de tu celular, activa el permiso \"Mostrar sobre otras apps\".</string>
+    <string name="permission_grant_button">Activar superposición</string>
+    <string name="permission_fallback_button">Continuar solo en la app</string>
+    <string name="notification_channel_name">Alerta de Racha</string>
+    <string name="notification_alert_title">Alerta activa</string>
+    <string name="notification_alert_body">Reproduciendo alerta sonora…</string>
+    <string name="notification_challenge_title">Desafío de monedas activo</string>
+    <string name="notification_challenge_body">Toca las 50 monedas antes de que termine el minuto.</string>
+    <string name="cd_message_popup">Mensaje de alerta importante</string>
+    <string name="cd_coin_button">Moneda coleccionable</string>
+    <string name="cd_matrix_rain">Lluvia verde de Matrix</string>
+    <string name="cd_shield_icon">Icono de escudo de permiso</string>
+    <string name="video_skip_hint">Reproduciendo secuencia…</string>
+    <string name="challenge_status_hint">¡Toca las 50 monedas para volver a la normalidad!</string>
+    <string name="matrix_countdown_label">MATRIX PROTOCOLO</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "Streak Alert",
+  "description": "Interactive streak alert prank and coin rescue overlay experience with audio, video, floating message, and Matrix rain.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
